@@ -1,1 +1,2 @@
 # bank_css
+I’ve been working on a small banking mini project checking balance, transferring money, viewing transaction history, and even generating a simple financial report. This project is mainly my way of practicing and understanding how basic financial operations can be automated with Python. I’m still learning, experimenting, and improving the logic step by step. It’s just the beginning, and I’ll keep expanding the features and making it more solid. If you’re into Python, automation, or fintech, I’d love to connect! 😊 
